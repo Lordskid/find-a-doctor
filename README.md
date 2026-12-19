@@ -1,48 +1,66 @@
 Find a Doctor
-A responsive doctor directory and appointment booking application built with Next.js and TypeScript.
+
+A responsive doctor directory and appointment booking application built with Next.js, React, TypeScript, and Tailwind CSS.
+
+Live Demo
+
+Visit Find a Doctor
 
 Features
+
 * Browse a directory of doctors.
 * Search doctors by name or specialty.
 * Filter doctors by medical specialty.
 * View individual doctor profiles.
 * Book appointments through a validated form.
-* Responsive design for desktop, tablet and mobile devices.
+* Validate patient information and prevent past appointment dates.
+* Display appointment confirmation after successful submission.
+* Responsive design for desktop, tablet, and mobile devices.
 * Mobile navigation with a hamburger menu.
 
 Technologies Used
+
 * Next.js
 * React
 * TypeScript
 * Tailwind CSS
 * JSON for local doctor data
 * Git and GitHub
+* Vercel for deployment
 
 Getting Started
 
 Prerequisites
+
+Make sure you have the following installed:
+
 * Node.js
 * npm
+* Git
 
 Installation
 
-Clone the repository:
+1. Clone the repository
 
-git clone https://github.com/Lordskid/-find-a-doctor.git
+git clone https://github.com/Lordskid/find-a-doctor.git
 
-Navigate into the project:
+2. Navigate into the project directory
 
-cd -find-a-doctor
+cd find-a-doctor
 
-Install dependencies:
+3. Install dependencies
 
 npm install
 
-Start the development server:
+4. Start the development server
 
 npm run dev
 
-Open http://localhost:3000 in your browser.
+5. Open your browser
+
+Visit:
+
+http://localhost:3000
 
 Project Structure
 
@@ -52,19 +70,32 @@ src/
 │   │   └── [id]/
 │   │       └── page.tsx
 │   ├── page.tsx
+│   ├── layout.tsx
 │   └── globals.css
+│
 ├── components/
 │   ├── AppointmentForm.tsx
 │   ├── DoctorsSection.tsx
 │   ├── Hero.tsx
 │   └── Navbar.tsx
-└── data/
-    └── doctors.json
+│
+├── data/
+│   └── doctors.json
+│
+└── types/
+    └── doctor.ts
 
-Data
+Data and Appointment Handling
 
-Doctor information is currently stored in a local JSON file. Appointment submissions display a confirmation message but are not stored in a database.
+Doctor information is currently stored in a local JSON file.
 
+Appointment submissions are validated on the frontend and display a confirmation message after successful submission. Appointment information is not currently stored in a database.
+
+Production Build
+
+To create an optimized production build, run:
+
+npm run build
 
 Author
 
